@@ -15,7 +15,7 @@ pkginfo==1.4.2
 pluggy==0.7.1
 py==1.11.0
 pylint==2.1.0
-pytest==4.3.0
+pytest==9.0.3
 pytest-cov==2.6.1
 pytz==2018.5
 requests==2.31.0
